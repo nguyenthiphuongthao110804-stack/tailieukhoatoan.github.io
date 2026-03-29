@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Thư viện tài liệu khoa Toán</title>
+</head>
+
+<body>
+  <h1>📚 Thư viện tài liệu khoa Toán</h1>
+  <p>Chào mừng bạn đến với kho tài liệu!</p>
+
+  <h2>Toán cao cấp</h2>
+  <ul>
+    <li><a href="#">Slide bài giảng</a></li>
+    <li><a href="#">Đề thi</a></li>
+  </ul>
+
+</body>
+</html>
